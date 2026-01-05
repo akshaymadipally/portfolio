@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Akshay Madipally — Frontend Developer Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container header">
+      <img src="akshay.png" alt="Akshay Madipally" class="profile-pic" />
+      <div class="intro">
+        <h1>Akshay Madipally</h1>
+        <h2>Frontend Developer • React.js • Next.js • UI/UX Enthusiast</h2>
+        <p class="meta">Hyderabad, Telangana, India • Open to opportunities</p>
+        <div class="cta">
+          <a href="https://www.linkedin.com/in/akshay-madipally-220ba9375" target="_blank" class="btn">LinkedIn</a>
+          <a href="#contact" class="btn btn-outline">Contact</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-card">
+    <section id="about" class="card about">
+      <h2>About Me</h2>
+      <p>I’m a frontend developer focused on building performant, accessible and responsive web applications. I enjoy translating design systems into reusable UI components, optimizing load times, and improving user flows.</p>
+      <p>Primary interests: component-driven architecture, accessibility (WCAG), progressive web apps, state management, CSS architecture, and developer ergonomics.</p>
+    </section>
+
+    <section id="experience" class="card">
+      <h2>Experience</h2>
+
+      <div class="job">
+        <h3>Frontend Developer — Sashverse Technologies</h3>
+        <span class="duration">2023 — Present</span>
+        <ul>
+          <li>Built scalable UI components using React and Next.js, reducing duplicate code across products by 35%.</li>
+          <li>Implemented SSR and ISR strategies in Next.js to improve first-contentful-paint and SEO for marketing pages.</li>
+          <li>Collaborated with designers to create pixel-perfect, responsive layouts and accessible components following WCAG AA standards.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <h3>Frontend Intern — (Previous Internship)</h3>
+        <span class="duration">2022 — 2023</span>
+        <ul>
+          <li>Converted static HTML/CSS prototypes into interactive React components and wrote unit tests using Jest.</li>
+          <li>Improved website performance by optimizing images, code-splitting, and lazy-loading assets.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="card projects">
+      <h2>Selected Projects</h2>
+
+      <div class="project">
+        <h3>Personal Dashboard (Next.js)</h3>
+        <p>Responsive dashboard with client-side charts, theme switching, and modular components. Features server-side rendering for initial load and client-side hydration for interactivity.</p>
+        <p><strong>Tech:</strong> Next.js, React, Recharts, Tailwind CSS (prototype), Vercel</p>
+      </div>
+
+      <div class="project">
+        <h3>E‑commerce UI Kit</h3>
+        <p>Reusable component library for product cards, filters, and checkout flows. Focused on accessibility and mobile-first design.</p>
+        <p><strong>Tech:</strong> React, Storybook, CSS Modules</p>
+      </div>
+
+      <div class="project">
+        <h3>Progressive Web App — Tasks Manager</h3>
+        <p>Offline-first task manager with service workers, local storage sync, and push notifications. Lightweight and optimized for low-bandwidth scenarios.</p>
+        <p><strong>Tech:</strong> React, Workbox, IndexedDB</p>
+      </div>
+    </section>
+
+    <section id="skills" class="card skills">
+      <h2>Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-col">
+          <h4>Frontend</h4>
+          <ul>
+            <li>React.js / Hooks / Context</li>
+            <li>Next.js (SSR, ISR, Routing)</li>
+            <li>JavaScript (ES6+), TypeScript (basics)</li>
+            <li>HTML5, Semantic Markup, ARIA</li>
+          </ul>
+        </div>
+        <div class="skill-col">
+          <h4>Styling & Design</h4>
+          <ul>
+            <li>CSS3, Flexbox, Grid</li>
+            <li>Responsive & Mobile‑First Design</li>
+            <li>CSS Modules, Styled Components</li>
+            <li>Design systems & component libraries</li>
+          </ul>
+        </div>
+        <div class="skill-col">
+          <h4>Performance & Tooling</h4>
+          <ul>
+            <li>Web Vitals optimization</li>
+            <li>Webpack, Vite, build optimization</li>
+            <li>Testing: Jest, React Testing Library</li>
+            <li>Git, CI/CD basics</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="subheading">Other skills & soft skills</h3>
+      <p>Collaboration, problem solving, mentoring juniors, code reviews, and strong communication with cross-functional teams.</p>
+    </section>
+
+    <section id="education" class="card">
+      <h2>Education</h2>
+      <div class="edu-item">
+        <h3>Sreenidhi Institute of Science and Technology</h3>
+        <span>B.Tech — Computer Science</span>
+        <p>Coursework: Web Development, Data Structures, Software Engineering</p>
+      </div>
+    </section>
+
+    <section id="certifications" class="card">
+      <h2>Certifications & Learning</h2>
+      <ul>
+        <li>Frontend Development (self-study projects and courses)</li>
+        <li>React — Practical projects & component architecture</li>
+        <li>Accessible Web Design (WCAG basics)</li>
+      </ul>
+    </section>
+
+    <section id="blog" class="card">
+      <h2>Articles & Notes</h2>
+      <p>Short articles and notes about frontend topics are helpful for interviews and learning. Example topics: CSS architecture, optimizing hydration in Next.js, accessible form controls.</p>
+    </section>
+
+    <section id="contact" class="card contact">
+      <h2>Contact</h2>
+      <p>If you'd like to reach out, email me at <a href="mailto:your.email@example.com">your.email@example.com</a> or use the contact form below (static HTML — replace with backend to enable).</p>
+      <form class="contact-form" onsubmit="event.preventDefault(); alert('This is a static demo form. Replace with a backend endpoint to submit.');">
+        <label>Name<input type="text" name="name" placeholder="Your name" required></label>
+        <label>Email<input type="email" name="email" placeholder="you@example.com" required></label>
+        <label>Message<textarea name="message" placeholder="Write a short message" required></textarea></label>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 Akshay Madipally — Built with HTML & CSS</p>
+      <p>Profile source: LinkedIn</p>
+    </div>
+  </footer>
+</body>
+</html>
